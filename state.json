@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-11-29T21:36:47.740893+00:00",
+  "savedAt": "2026-11-30T03:12:43.276078+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 239,
-    "trophies": 681,
+    "trophies": 709,
     "bestTrophies": 5070,
     "warStars": 1984,
     "builderHallLevel": 10,
@@ -13,7 +13,7 @@
     "bestBuilderBaseTrophies": 5121,
     "role": "member",
     "warPreference": "in",
-    "donations": 4877,
+    "donations": 5085,
     "donationsReceived": 742,
     "clanCapitalContributions": 4183435,
     "clan": {
@@ -1167,9 +1167,9 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 105629,
+      "value": 105739,
       "target": 25000,
-      "completionInfo": "Total capacity donated: 105629",
+      "completionInfo": "Total capacity donated: 105739",
       "village": "home"
     },
     {
@@ -1239,9 +1239,9 @@
     {
       "name": "Sharing is caring",
       "stars": 2,
-      "value": 5308,
+      "value": 5316,
       "target": 10000,
-      "completionInfo": "Total Spell capacity donated: 5308",
+      "completionInfo": "Total Spell capacity donated: 5316",
       "village": "home"
     },
     {
@@ -1375,9 +1375,9 @@
     {
       "name": "Siege Sharer",
       "stars": 2,
-      "value": 1517,
+      "value": 1520,
       "target": 5000,
-      "completionInfo": "Total Siege Machines donated: 1517",
+      "completionInfo": "Total Siege Machines donated: 1520",
       "village": "home"
     },
     {
