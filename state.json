@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-04T05:46:24.077258+00:00",
+  "savedAt": "2026-12-04T14:30:06.675775+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -162,7 +162,6 @@
         "name": "Super Wall Breaker",
         "level": 1,
         "maxLevel": 11,
-        "superTroopIsActive": true,
         "village": "home"
       },
       {
