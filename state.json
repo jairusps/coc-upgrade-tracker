@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-04T14:30:06.675775+00:00",
+  "savedAt": "2026-12-04T22:22:48.617167+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -13,7 +13,7 @@
     "bestBuilderBaseTrophies": 5121,
     "role": "member",
     "warPreference": "in",
-    "donations": 410,
+    "donations": 445,
     "donationsReceived": 0,
     "clanCapitalContributions": 4183435,
     "clan": {
@@ -1084,9 +1084,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6129,
+      "value": 6131,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6129",
+      "completionInfo": "Total obstacles removed: 6131",
       "village": "home"
     },
     {
@@ -1172,9 +1172,9 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 106013,
+      "value": 106048,
       "target": 25000,
-      "completionInfo": "Total capacity donated: 106013",
+      "completionInfo": "Total capacity donated: 106048",
       "village": "home"
     },
     {
@@ -1340,9 +1340,9 @@
     {
       "name": "Well Seasoned",
       "stars": 3,
-      "value": 221340,
+      "value": 221350,
       "target": 50000,
-      "completionInfo": "Total Season Challenges points: 221340",
+      "completionInfo": "Total Season Challenges points: 221350",
       "village": "home"
     },
     {
@@ -1388,9 +1388,9 @@
     {
       "name": "Aggressive Capitalism",
       "stars": 3,
-      "value": 3342165,
+      "value": 3347985,
       "target": 1000000,
-      "completionInfo": "Total Capital Gold looted: 3342165",
+      "completionInfo": "Total Capital Gold looted: 3347985",
       "village": "clanCapital"
     },
     {
