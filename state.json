@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T04:08:02.895599+00:00",
+  "savedAt": "2026-12-05T14:04:19.818631+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -7,13 +7,13 @@
     "expLevel": 239,
     "trophies": 687,
     "bestTrophies": 5070,
-    "warStars": 1990,
+    "warStars": 1993,
     "builderHallLevel": 10,
     "builderBaseTrophies": 4925,
     "bestBuilderBaseTrophies": 5121,
     "role": "member",
     "warPreference": "in",
-    "donations": 445,
+    "donations": 509,
     "donationsReceived": 0,
     "clanCapitalContributions": 4183435,
     "clan": {
@@ -162,6 +162,7 @@
         "name": "Super Wall Breaker",
         "level": 1,
         "maxLevel": 11,
+        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -412,6 +413,12 @@
       },
       {
         "name": "Wall Breaker Squad",
+        "level": 1,
+        "maxLevel": 3,
+        "village": "home"
+      },
+      {
+        "name": "Minion Squad",
         "level": 1,
         "maxLevel": 3,
         "village": "home"
@@ -1172,9 +1179,9 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 106048,
+      "value": 106108,
       "target": 25000,
-      "completionInfo": "Total capacity donated: 106048",
+      "completionInfo": "Total capacity donated: 106108",
       "village": "home"
     },
     {
@@ -1188,9 +1195,9 @@
     {
       "name": "Heroic Heist",
       "stars": 3,
-      "value": 76190628,
+      "value": 76191718,
       "target": 1000000,
-      "completionInfo": "Total Dark Elixir looted: 76190628",
+      "completionInfo": "Total Dark Elixir looted: 76191718",
       "village": "home"
     },
     {
@@ -1220,9 +1227,9 @@
     {
       "name": "War Hero",
       "stars": 3,
-      "value": 1990,
+      "value": 1993,
       "target": 1000,
-      "completionInfo": "Total Stars scored for clan in Clan War battles: 1990",
+      "completionInfo": "Total Stars scored for clan in Clan War battles: 1993",
       "village": "home"
     },
     {
@@ -1244,9 +1251,9 @@
     {
       "name": "Sharing is caring",
       "stars": 2,
-      "value": 5332,
+      "value": 5336,
       "target": 10000,
-      "completionInfo": "Total Spell capacity donated: 5332",
+      "completionInfo": "Total Spell capacity donated: 5336",
       "village": "home"
     },
     {
@@ -1324,9 +1331,9 @@
     {
       "name": "War League Legend",
       "stars": 3,
-      "value": 769,
+      "value": 772,
       "target": 250,
-      "completionInfo": "Total Stars scored for clan in War League battles: 769",
+      "completionInfo": "Total Stars scored for clan in War League battles: 772",
       "village": "home"
     },
     {
@@ -1340,9 +1347,9 @@
     {
       "name": "Well Seasoned",
       "stars": 3,
-      "value": 221350,
+      "value": 221380,
       "target": 50000,
-      "completionInfo": "Total Season Challenges points: 221350",
+      "completionInfo": "Total Season Challenges points: 221380",
       "village": "home"
     },
     {
@@ -1372,9 +1379,9 @@
     {
       "name": "Superb Work",
       "stars": 3,
-      "value": 418,
+      "value": 419,
       "target": 250,
-      "completionInfo": "Total times Super Troops boosted: 418",
+      "completionInfo": "Total times Super Troops boosted: 419",
       "village": "home"
     },
     {
@@ -1388,9 +1395,9 @@
     {
       "name": "Aggressive Capitalism",
       "stars": 3,
-      "value": 3347985,
+      "value": 3351655,
       "target": 1000000,
-      "completionInfo": "Total Capital Gold looted: 3347985",
+      "completionInfo": "Total Capital Gold looted: 3351655",
       "village": "clanCapital"
     },
     {
