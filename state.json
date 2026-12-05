@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T14:04:19.818631+00:00",
+  "savedAt": "2026-12-05T22:11:58.908012+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -15,7 +15,7 @@
     "warPreference": "in",
     "donations": 509,
     "donationsReceived": 0,
-    "clanCapitalContributions": 4183435,
+    "clanCapitalContributions": 4215480,
     "clan": {
       "tag": "#2P0GLJ0CC",
       "name": "DutchKings",
@@ -1091,9 +1091,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6131,
+      "value": 6136,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6131",
+      "completionInfo": "Total obstacles removed: 6136",
       "village": "home"
     },
     {
@@ -1395,17 +1395,17 @@
     {
       "name": "Aggressive Capitalism",
       "stars": 3,
-      "value": 3351655,
+      "value": 3367610,
       "target": 1000000,
-      "completionInfo": "Total Capital Gold looted: 3351655",
+      "completionInfo": "Total Capital Gold looted: 3367610",
       "village": "clanCapital"
     },
     {
       "name": "Most Valuable Clanmate",
       "stars": 3,
-      "value": 4183435,
+      "value": 4215480,
       "target": 2000000,
-      "completionInfo": "Total Capital Gold contributed: 4183435",
+      "completionInfo": "Total Capital Gold contributed: 4215480",
       "village": "clanCapital"
     },
     {
