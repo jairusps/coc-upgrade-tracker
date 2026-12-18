@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-12-18T04:32:31.986322+00:00",
+  "savedAt": "2026-12-18T10:58:57.316952+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 734,
+    "trophies": 753,
     "bestTrophies": 5070,
     "warStars": 2019,
     "builderHallLevel": 10,
@@ -162,7 +162,6 @@
         "name": "Super Wall Breaker",
         "level": 1,
         "maxLevel": 11,
-        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -486,7 +485,7 @@
       },
       {
         "name": "Angry Jelly",
-        "level": 13,
+        "level": 14,
         "maxLevel": 15,
         "village": "home"
       },
