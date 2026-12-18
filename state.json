@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-12-18T16:41:52.747911+00:00",
+  "savedAt": "2026-12-18T20:58:16.686220+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 753,
+    "trophies": 762,
     "bestTrophies": 5070,
     "warStars": 2019,
     "builderHallLevel": 10,
@@ -13,7 +13,7 @@
     "bestBuilderBaseTrophies": 5121,
     "role": "member",
     "warPreference": "in",
-    "donations": 1618,
+    "donations": 1677,
     "donationsReceived": 1514,
     "clanCapitalContributions": 4269906,
     "clan": {
@@ -384,7 +384,6 @@
         "name": "Super Yeti",
         "level": 1,
         "maxLevel": 9,
-        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -1191,9 +1190,9 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 106843,
+      "value": 106898,
       "target": 25000,
-      "completionInfo": "Total capacity donated: 106843",
+      "completionInfo": "Total capacity donated: 106898",
       "village": "home"
     },
     {
@@ -1263,9 +1262,9 @@
     {
       "name": "Sharing is caring",
       "stars": 2,
-      "value": 5380,
+      "value": 5384,
       "target": 10000,
-      "completionInfo": "Total Spell capacity donated: 5380",
+      "completionInfo": "Total Spell capacity donated: 5384",
       "village": "home"
     },
     {
