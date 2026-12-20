@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-20T15:58:42.337828+00:00",
+  "savedAt": "2026-12-20T19:55:59.039251+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -425,6 +425,12 @@
       },
       {
         "name": "Balloon Squad",
+        "level": 1,
+        "maxLevel": 3,
+        "village": "home"
+      },
+      {
+        "name": "Golem Witch Squad",
         "level": 1,
         "maxLevel": 3,
         "village": "home"
@@ -1151,33 +1157,33 @@
     {
       "name": "Wall Buster",
       "stars": 3,
-      "value": 269597,
+      "value": 269647,
       "target": 2000,
-      "completionInfo": "Total Walls destroyed: 269597",
+      "completionInfo": "Total Walls destroyed: 269647",
       "village": "home"
     },
     {
       "name": "Humiliator",
       "stars": 3,
-      "value": 7469,
+      "value": 7476,
       "target": 2000,
-      "completionInfo": "Total Town Halls destroyed: 7469",
+      "completionInfo": "Total Town Halls destroyed: 7476",
       "village": "home"
     },
     {
       "name": "Union Buster",
       "stars": 3,
-      "value": 33664,
+      "value": 33699,
       "target": 2500,
-      "completionInfo": "Total Builder's Huts destroyed: 33664",
+      "completionInfo": "Total Builder's Huts destroyed: 33699",
       "village": "home"
     },
     {
       "name": "Conqueror",
       "stars": 3,
-      "value": 8458,
+      "value": 8465,
       "target": 5000,
-      "completionInfo": "Total multiplayer battles won: 8458",
+      "completionInfo": "Total multiplayer battles won: 8465",
       "village": "home"
     },
     {
@@ -1199,17 +1205,17 @@
     {
       "name": "Mortar Mauler",
       "stars": 3,
-      "value": 27404,
+      "value": 27432,
       "target": 5000,
-      "completionInfo": "Total Mortars destroyed: 27404",
+      "completionInfo": "Total Mortars destroyed: 27432",
       "village": "home"
     },
     {
       "name": "Heroic Heist",
       "stars": 3,
-      "value": 77420355,
+      "value": 77495469,
       "target": 1000000,
-      "completionInfo": "Total Dark Elixir looted: 77420355",
+      "completionInfo": "Total Dark Elixir looted: 77495469",
       "village": "home"
     },
     {
@@ -1223,17 +1229,17 @@
     {
       "name": "X-Bow Exterminator",
       "stars": 3,
-      "value": 23043,
+      "value": 23071,
       "target": 2500,
-      "completionInfo": "Total X-Bows destroyed: 23043",
+      "completionInfo": "Total X-Bows destroyed: 23071",
       "village": "home"
     },
     {
       "name": "Firefighter",
       "stars": 3,
-      "value": 16150,
+      "value": 16171,
       "target": 5000,
-      "completionInfo": "Total Inferno Towers destroyed: 16150",
+      "completionInfo": "Total Inferno Towers destroyed: 16171",
       "village": "home"
     },
     {
@@ -1255,9 +1261,9 @@
     {
       "name": "Anti-Artillery",
       "stars": 3,
-      "value": 4642,
+      "value": 4643,
       "target": 2000,
-      "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 4642",
+      "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 4643",
       "village": "home"
     },
     {
@@ -1367,25 +1373,25 @@
     {
       "name": "Shattered and Scattered",
       "stars": 3,
-      "value": 9818,
+      "value": 9830,
       "target": 4000,
-      "completionInfo": "Total Scattershots destroyed: 9818",
+      "completionInfo": "Total Scattershots destroyed: 9830",
       "village": "home"
     },
     {
       "name": "Not So Easy This Time",
       "stars": 3,
-      "value": 6479,
+      "value": 6486,
       "target": 2000,
-      "completionInfo": "Weaponized Town Halls destroyed: 6479",
+      "completionInfo": "Weaponized Town Halls destroyed: 6486",
       "village": "home"
     },
     {
       "name": "Bust This!",
       "stars": 3,
-      "value": 24224,
+      "value": 24253,
       "target": 2500,
-      "completionInfo": "Total weaponized Builder's Huts destroyed: 24224",
+      "completionInfo": "Total weaponized Builder's Huts destroyed: 24253",
       "village": "home"
     },
     {
@@ -1423,17 +1429,17 @@
     {
       "name": "Counterspell",
       "stars": 3,
-      "value": 8765,
+      "value": 8779,
       "target": 4000,
-      "completionInfo": "Total Spell Towers Destroyed: 8765",
+      "completionInfo": "Total Spell Towers Destroyed: 8779",
       "village": "home"
     },
     {
       "name": "Monolith Masher",
       "stars": 3,
-      "value": 4273,
+      "value": 4280,
       "target": 2000,
-      "completionInfo": "Total Monoliths Destroyed: 4273",
+      "completionInfo": "Total Monoliths Destroyed: 4280",
       "village": "home"
     },
     {
@@ -1455,33 +1461,33 @@
     {
       "name": "Multi-Archer Tower Terminator",
       "stars": 3,
-      "value": 8353,
+      "value": 8374,
       "target": 5000,
-      "completionInfo": "Total Multi-Archer Towers Destroyed: 8353",
+      "completionInfo": "Total Multi-Archer Towers Destroyed: 8374",
       "village": "home"
     },
     {
       "name": "Ricochet Cannon Crusher",
       "stars": 3,
-      "value": 8206,
+      "value": 8227,
       "target": 5000,
-      "completionInfo": "Total Ricochet Cannons Destroyed: 8206",
+      "completionInfo": "Total Ricochet Cannons Destroyed: 8227",
       "village": "home"
     },
     {
       "name": "Firespitter Finisher",
       "stars": 3,
-      "value": 4273,
+      "value": 4287,
       "target": 4000,
-      "completionInfo": "Total Firespitters Destroyed: 4273",
+      "completionInfo": "Total Firespitters Destroyed: 4287",
       "village": "home"
     },
     {
       "name": "Multi-Gear Tower Trampler",
       "stars": 3,
-      "value": 2083,
+      "value": 2090,
       "target": 2000,
-      "completionInfo": "Total Multi-Gear Towers Destroyed: 2083",
+      "completionInfo": "Total Multi-Gear Towers Destroyed: 2090",
       "village": "home"
     },
     {
@@ -1495,9 +1501,9 @@
     {
       "name": "Crafter’s Nightmare",
       "stars": 2,
-      "value": 1439,
+      "value": 1446,
       "target": 2000,
-      "completionInfo": "Total Crafted Defenses Destroyed: 1439",
+      "completionInfo": "Total Crafted Defenses Destroyed: 1446",
       "village": "home"
     },
     {
