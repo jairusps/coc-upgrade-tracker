@@ -1,13 +1,13 @@
 {
-  "savedAt": "2026-12-21T12:43:51.398179+00:00",
+  "savedAt": "2026-12-21T21:30:41.419210+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 0,
+    "trophies": 25,
     "bestTrophies": 5070,
-    "warStars": 2019,
+    "warStars": 2024,
     "builderHallLevel": 10,
     "builderBaseTrophies": 4925,
     "bestBuilderBaseTrophies": 5121,
@@ -1109,9 +1109,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6197,
+      "value": 6200,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6197",
+      "completionInfo": "Total obstacles removed: 6200",
       "village": "home"
     },
     {
@@ -1213,9 +1213,9 @@
     {
       "name": "Heroic Heist",
       "stars": 3,
-      "value": 77495469,
+      "value": 77498009,
       "target": 1000000,
-      "completionInfo": "Total Dark Elixir looted: 77495469",
+      "completionInfo": "Total Dark Elixir looted: 77498009",
       "village": "home"
     },
     {
@@ -1245,9 +1245,9 @@
     {
       "name": "War Hero",
       "stars": 3,
-      "value": 2019,
+      "value": 2024,
       "target": 1000,
-      "completionInfo": "Total Stars scored for clan in Clan War battles: 2019",
+      "completionInfo": "Total Stars scored for clan in Clan War battles: 2024",
       "village": "home"
     },
     {
@@ -1365,9 +1365,9 @@
     {
       "name": "Well Seasoned",
       "stars": 3,
-      "value": 222870,
+      "value": 222910,
       "target": 50000,
-      "completionInfo": "Total Season Challenges points: 222870",
+      "completionInfo": "Total Season Challenges points: 222910",
       "village": "home"
     },
     {
