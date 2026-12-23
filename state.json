@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-12-22T23:43:15.573978+00:00",
+  "savedAt": "2026-12-23T05:17:33.984711+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 380,
+    "trophies": 405,
     "bestTrophies": 5070,
     "warStars": 2024,
     "builderHallLevel": 10,
@@ -13,7 +13,7 @@
     "bestBuilderBaseTrophies": 5121,
     "role": "member",
     "warPreference": "in",
-    "donations": 1961,
+    "donations": 2020,
     "donationsReceived": 1573,
     "clanCapitalContributions": 4269906,
     "clan": {
@@ -1109,9 +1109,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6205,
+      "value": 6206,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6205",
+      "completionInfo": "Total obstacles removed: 6206",
       "village": "home"
     },
     {
@@ -1197,9 +1197,9 @@
     {
       "name": "Friend in Need",
       "stars": 3,
-      "value": 107053,
+      "value": 107108,
       "target": 25000,
-      "completionInfo": "Total capacity donated: 107053",
+      "completionInfo": "Total capacity donated: 107108",
       "village": "home"
     },
     {
@@ -1269,9 +1269,9 @@
     {
       "name": "Sharing is caring",
       "stars": 2,
-      "value": 5393,
+      "value": 5397,
       "target": 10000,
-      "completionInfo": "Total Spell capacity donated: 5393",
+      "completionInfo": "Total Spell capacity donated: 5397",
       "village": "home"
     },
     {
