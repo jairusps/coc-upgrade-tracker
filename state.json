@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-12-30T03:17:54.901733+00:00",
+  "savedAt": "2026-12-30T11:37:43.722069+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 177,
+    "trophies": 190,
     "bestTrophies": 5070,
     "warStars": 2047,
     "builderHallLevel": 10,
@@ -385,6 +385,7 @@
         "name": "Super Yeti",
         "level": 1,
         "maxLevel": 9,
+        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -1115,9 +1116,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6236,
+      "value": 6239,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6236",
+      "completionInfo": "Total obstacles removed: 6239",
       "village": "home"
     },
     {
@@ -1403,9 +1404,9 @@
     {
       "name": "Superb Work",
       "stars": 3,
-      "value": 427,
+      "value": 428,
       "target": 250,
-      "completionInfo": "Total times Super Troops boosted: 427",
+      "completionInfo": "Total times Super Troops boosted: 428",
       "village": "home"
     },
     {
