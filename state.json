@@ -1,11 +1,11 @@
 {
-  "savedAt": "2026-12-31T00:55:02.455728+00:00",
+  "savedAt": "2026-12-31T07:45:43.253755+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
     "townHallLevel": 18,
     "expLevel": 240,
-    "trophies": 272,
+    "trophies": 286,
     "bestTrophies": 5070,
     "warStars": 2047,
     "builderHallLevel": 10,
@@ -1116,9 +1116,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6240,
+      "value": 6242,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6240",
+      "completionInfo": "Total obstacles removed: 6242",
       "village": "home"
     },
     {
