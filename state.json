@@ -1,5 +1,5 @@
 {
-  "savedAt": "2027-01-01T12:17:58.900069+00:00",
+  "savedAt": "2027-01-01T20:42:17.725403+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -162,6 +162,7 @@
         "name": "Super Wall Breaker",
         "level": 1,
         "maxLevel": 11,
+        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -1403,9 +1404,9 @@
     {
       "name": "Superb Work",
       "stars": 3,
-      "value": 428,
+      "value": 429,
       "target": 250,
-      "completionInfo": "Total times Super Troops boosted: 428",
+      "completionInfo": "Total times Super Troops boosted: 429",
       "village": "home"
     },
     {
