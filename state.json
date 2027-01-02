@@ -1,5 +1,5 @@
 {
-  "savedAt": "2027-01-02T01:50:35.605773+00:00",
+  "savedAt": "2027-01-02T08:52:27.854039+00:00",
   "player": {
     "tag": "#LL9YPR90P",
     "name": "jairus paul",
@@ -385,7 +385,6 @@
         "name": "Super Yeti",
         "level": 1,
         "maxLevel": 9,
-        "superTroopIsActive": true,
         "village": "home"
       },
       {
@@ -1116,9 +1115,9 @@
     {
       "name": "Nice and Tidy",
       "stars": 3,
-      "value": 6249,
+      "value": 6250,
       "target": 500,
-      "completionInfo": "Total obstacles removed: 6249",
+      "completionInfo": "Total obstacles removed: 6250",
       "village": "home"
     },
     {
